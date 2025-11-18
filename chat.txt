@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+  <header>
+    <div>
+      <img src="./imagenes/logo de ropa.png" alt="logo de magic">
+    </div>
+    <nav>
+<ul>
+        
+     <a href="https://tiendaflame.mitiendanube.com"><li>INICIO</li></a>
+     <a href="https://viruss.empretienda.com.ar/productos"><li>PRODUCTOS</li></a>
+     <a href="https://tiendaflame.mitiendanube.com/contacto"><li>CONTACTO</li></a>  
+    </ul>
+    </nav>
+  </header>
+   <div class="contenedor">
+  <div>
+  </div>
+    <div class="caja">
+      <img src="./imagenes/logo de ropa.png" alt="logo de emprendimiento de ropa">
+  <h1>¿QUIENES SOMOS?</h1> 
+  <p>somos un emprendimiento de ropa unico ya que contamos con diseños de ropa con un estilo original para las personas que buscan vestirte bien, tambien convinaremos prendas de futbol para los aposionados de este deporte y muchas mas cosas para que nuestro catalago sea completo y tengan una variedad de cosas para seleccionar y vestir.</p> 
+    </div>
+    <div class="caja">
+<img src="./imagenes/objetivos.webp" alt="objetivos de magic syle">
+  <h1>¿CUAL ES NUESTRO OBJETIVO?</h1>
+  <p>nuestro gran objetivo es vestir con estilo a muchos de ustedes y obtener ventas internacionales para que mas personas nos conozcan y llevar estas prendas a otro nivel.</p>
+    </div>
+   </div>
+  <footer>
+  <p> conocenos un poco mas en nuestras redes sociales </p>
+  </footer>
+  <div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3427.557642126596!2d-60.595426925116215!3d-30.786992574558127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x944ad7d21d95edef%3A0x880c967b0ef80099!2sBatalla%20de%20Tucum%C3%A1n%202558%2C%20S3040ATK%20San%20Justo%2C%20Santa%20Fe!5e0!3m2!1ses!2sar!4v1748118619630!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/RVEMnNzBqrI?si=NPSSHkJv3kHfs-HP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</body>
+</html>

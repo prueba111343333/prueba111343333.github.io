@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OffsideRetro - Shorts</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+  <div class="header">
+    <img src="./imagenes/logo.jpg" alt="Logo">
+    <h1>OffsideRetro</h1>
+</div>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+          data-bs-target="#navbarNav" aria-controls="navbarNav" 
+          aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+              <a class="nav-link" href="actualess.html">Camisetas actuales</a>
+          </li>
+
+          <li class="nav-item">
+              <a class="nav-link" href="retroo.html">Camisetas retros</a>
+          </li>
+
+          <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+
+          <li class="nav-item">
+              <a class="nav-link" href="carrito.html">
+                🛒 Carrito <span id="cartCount" class="badge bg-danger">0</span>
+              </a>
+          </li>
+
+      </ul>
+  </div>
+</nav>
+
+
+<!-- PRODUCTOS -->
+<section class="products-section">
+
+    <h2>Apartado de Shorts</h2>
+
+    <div class="product-grid">
+
+        <!-- PRODUCTO TEMPLATE REUTILIZABLE -->
+        <!-- Cada tarjeta agrega la info al carrito correctamente -->
+        
+        <div class="product">
+            <img src="./imagenesShorts/shortchacarita.jpg">
+            <div class="product-info">
+                <h3>Chacarita</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle disabled">L</span>
+                <span class="talle">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Chacarita',16500,'./imagenesShorts/shortchacarita.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortchicago.jpg">
+            <div class="product-info">
+                <h3>Chicago</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle">L</span>
+                <span class="talle disabled">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Chicago',16500,'./imagenesShorts/shortchicago.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortcorinthians.jpg">
+            <div class="product-info">
+                <h3>Corinthians</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle">L</span>
+                <span class="talle disabled">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Corinthians',16500,'./imagenesShorts/shortcorinthians.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortdeportivo.jpg">
+            <div class="product-info">
+                <h3>Deportivo Merlo</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle disabled">L</span>
+                <span class="talle">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Deportivo Merlo',16500,'./imagenesShorts/shortdeportivo.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortestudiante.jpg">
+            <div class="product-info">
+                <h3>Estudiantes de Caseros</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle">M</span>
+                <span class="talle disabled">L</span>
+                <span class="talle disabled">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Estudiantes de Caseros',16500,'./imagenesShorts/shortestudiante.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortflamengo.jpg">
+            <div class="product-info">
+                <h3>Flamengo</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle">L</span>
+                <span class="talle disabled">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Flamengo',16500,'./imagenesShorts/shortflamengo.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortestudiantes.jpg">
+            <div class="product-info">
+                <h3>Chaco For Ever</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle">L</span>
+                <span class="talle disabled">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Chaco For Ever',16500,'./imagenesShorts/shortestudiantes.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortindependiente.jpg">
+            <div class="product-info">
+                <h3>Independiente</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle disabled">L</span>
+                <span class="talle">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Independiente',16500,'./imagenesShorts/shortindependiente.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortparanaence.jpg">
+            <div class="product-info">
+                <h3>Paranaense</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle disabled">L</span>
+                <span class="talle">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('Paranaense',16500,'./imagenesShorts/shortparanaence.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="./imagenesShorts/shortriver.jpg">
+            <div class="product-info">
+                <h3>River Plate</h3>
+                <div class="price">$16500</div>
+
+                <span class="talle disabled">S</span>
+                <span class="talle disabled">M</span>
+                <span class="talle disabled">L</span>
+                <span class="talle">XL</span>
+                <span class="talle disabled">XXL</span>
+
+                <button class="add-btn" onclick="agregar('River Plate',16500,'./imagenesShorts/shortriver.jpg')">
+                    Agregar al carrito
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script src="cart.js"></script>
+<script src="contador.js"></script>
+
+<script>
+function agregar(nombre, precio, imagen) {
+    const producto = {
+        nombre,
+        precio,
+        imagen,
+        talle: "XL" // podés modificar esto si querés manejar talles reales
+    };
+
+    addToCart(producto);
+}
+</script>
+
+</body>
+</html>

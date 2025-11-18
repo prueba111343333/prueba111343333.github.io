@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>OffsideRetro</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384- GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    </head>
+    <body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+  <div class="header">
+    <img src="./imagenes/logo.jpg" alt="Logo">
+    <h1>OffsideRetro</h1>
+</div>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+          data-bs-target="#navbarNav" aria-controls="navbarNav" 
+          aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+              <a class="nav-link" href="retroo.html">Camisetas retros</a>
+          </li>
+
+          <li class="nav-item">
+              <a class="nav-link" href="shortss.html">Shorts</a>
+          </li>
+
+          <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+
+          <li class="nav-item">
+              <a class="nav-link" href="carrito.html">
+                🛒 Carrito <span id="cartCount" class="badge bg-danger">0</span>
+              </a>
+          </li>
+
+      </ul>
+  </div>
+</nav>
+
+
+<!-- PRODUCTOS -->
+<section class="products-section">
+
+    <!-- Cambiá este título según la página -->
+    <h2>Apartado de Camisetas Actuales</h2>
+
+    <div class="product-grid">
+
+        <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/river.jpg">
+            <div class="product-info">
+                <h3>River 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'River 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/river.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/arsenal.jpg">
+            <div class="product-info">
+                <h3>Arsenal 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'Arsenal 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/arsenal.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/athletico.jpg">
+            <div class="product-info">
+                <h3>Athletico de Madrid 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle disabled">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'Atlético de Madrid 2025', precio:25000, talle:'M', imagen:'./imagenesActuales/athletico.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/boca.jpg">
+            <div class="product-info">
+                <h3>Boca 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle">L</span>
+    <span class="talle disabled">XL</span>
+    <span class="talle disabled">XXL</span>
+               <button class="add-btn w-100"
+onclick="addToCart({nombre:'Boca 2025', precio:25000, talle:'L', imagen:'./imagenesActuales/boca.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/chicago.jpg">
+            <div class="product-info">
+                <h3>Chicago 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+              <button class="add-btn w-100"
+onclick="addToCart({nombre:'Chicago 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/chicago.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/city.jpg">
+            <div class="product-info">
+                <h3>Manchester City 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle disabled">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'Manchester City 2025', precio:25000, talle:'M', imagen:'./imagenesActuales/city.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/corhintiasblanca.jpg">
+            <div class="product-info">
+                <h3>Corinthians 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle disabled">XL</span>
+    <span class="talle">XXL</span>
+               <button class="add-btn w-100"
+onclick="addToCart({nombre:'Corinthians Blanca 2025', precio:25000, talle:'XXL', imagen:'./imagenesActuales/corhintiasblanca.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/inter.jpg">
+            <div class="product-info">
+                <h3>Inter 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'Inter 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/inter.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/liverpool.jpg">
+            <div class="product-info">
+                <h3>Liverpool 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle disabled">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'Liverpool 2025', precio:25000, talle:'M', imagen:'./imagenesActuales/liverpool.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/quilmes.jpg">
+            <div class="product-info">
+                <h3>Quilmes 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+               <button class="add-btn w-100"
+onclick="addToCart({nombre:'Quilmes 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/quilmes.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+        <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/rivernegra.jpg">
+            <div class="product-info">
+                <h3>River Alternativa 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'River Alternativa 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/rivernegra.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+        <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/sanlorenzo.jpg">
+            <div class="product-info">
+                <h3>San Lorenzo Alternativa 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+               <button class="add-btn w-100"
+onclick="addToCart({nombre:'San Lorenzo Alternativa 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/sanlorenzo.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+        <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/riversuplente.jpg">
+            <div class="product-info">
+                <h3>River Suplente 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+               <button class="add-btn w-100"
+onclick="addToCart({nombre:'River Suplente 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/riversuplente.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+        <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/ajax.jpg">
+            <div class="product-info">
+                <h3>Ajax 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'Ajax 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/ajax.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+        <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/roma.jpg">
+            <div class="product-info">
+                <h3>Roma 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+               <button class="add-btn w-100"
+onclick="addToCart({nombre:'Roma 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/roma.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+         <!-- PRODUCTO 1 -->
+        <div class="product">
+            <img src="./imagenesActuales/corinthiansnaranja.jpg">
+            <div class="product-info">
+                <h3>Corinthians 2025</h3>
+                <div class="price">$25.000</div>
+                <span class="talle disabled">S</span>
+    <span class="talle disabled">M</span>
+    <span class="talle disabled">L</span>
+    <span class="talle">XL</span>
+    <span class="talle disabled">XXL</span>
+                <button class="add-btn w-100"
+onclick="addToCart({nombre:'Corinthians Naranja 2025', precio:25000, talle:'XL', imagen:'./imagenesActuales/corinthiansnaranja.jpg'})">
+    Agregar al carrito
+</button>
+
+            </div>
+        </div>
+
+        
+
+       
+</section>
+
+<script>
+    function addToCart() {
+        alert("Producto agregado al carrito (falta conectar el carrito real)");
+    }
+</script>
+
+<script src="cart.js"></script>
+<script src="contador.js"></script>
+
+
+</body>
+<script src="cart.js"></script>
